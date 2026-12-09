@@ -1,0 +1,24 @@
+
+---
+import { Image } from "astro:assets";
+---
+
+<header class="sticky top-0 z-50 bg-[#101216] md:px-5">
+  <div class="flex justify-between items-center">
+    <section class="flex gap-x-20 items-center h-20">
+      <a href="/" class="flex items-center">
+        <Image
+          src="/logo-rick-morty.svg"
+          alt="Citadela DB logo"
+          width={40}
+          height={40}
+          class="size-7 md:size-10"
+        />
+        <span class="font-bold text-sm md:text-2xl text-white">
+          Citadela DB
+        </span>
+      </a>
+    </section>
+    
+  </div>
+</header>

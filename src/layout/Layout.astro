@@ -1,6 +1,8 @@
 ---
 import "../styles/global.css";
 
+import Topbar from "../components/TopBar.astro";
+
 interface Props {
   title: string;
 }
@@ -16,6 +18,7 @@ const { title } = Astro.props;
     <title>Citadela BD | {title}</title>
   </head>
   <body class="bg-[#101216] px-5 text-white">
+    <Topbar />
     <main class="">
       <div class="mx-auto container">
         <slot />
