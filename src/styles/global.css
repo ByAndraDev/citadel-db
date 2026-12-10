@@ -1,1 +1,13 @@
 @import "tailwindcss";
+
+@font-face {
+    font-family: "PulpDisplay";
+    src: url("/fonts/PulpDisplay-ExtraLight.woff2") format("woff2");
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+
+@theme {
+    --font-pulp-display: "PulpDisplay";
+}
