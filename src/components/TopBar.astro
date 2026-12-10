@@ -1,23 +1,46 @@
 
 ---
 import { Image } from "astro:assets";
+
+const ROUTES = [
+  { name: "Inicio", path: "/" },
+  { name: "Personajes", path: "/characters" },
+  { name: "Ubicaciones", path: "/locations" },
+  { name: "Episodios", path: "/episodes" },
+];
 ---
 
-<header class="sticky top-0 z-50 md:p-5">
-  <div class="flex justify-between items-center">
-    <section class="flex gap-x-20 items-center h-20">
-      <a href="/" class="flex items-center">
+<header class="sticky top-0 z-50 md:p-5 border-b border-white/20" >
+  <div class="flex gap-x-20 items-center ">
+    <section class="flex gap-x-20 items-center">
+      <a href="/" class="flex items-center w-max gap-x-4">
         <Image
           src="/logo-rick-morty.svg"
           alt="Citadela DB logo"
           width={40}
           height={40}
-          class="size-7 md:size-15"
+          class="size-7 md:size-12"
           loading="eager"
         />
+        <span class="text-lg md:text-3xl font-bold">
+          Citadela BD
+        </span>
        
       </a>
     </section>
+
+    <section class=" flex justify-center">
+      <nav class="flex gap-x-8 items-center text-gray-400">
+        {ROUTES.map((route) => (
+          <a
+            href={route.path}
+            class=" flex justify-center items-center  hover:text-gray-300 rounded-full ransition-colors duration-300"
+          >
+            {route.name}
+          </a>
+        ))}
+      </nav>
+    </section>
     
   </div>
-</header>
+</header> 
